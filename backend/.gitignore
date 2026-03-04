@@ -1,0 +1,19 @@
+# Dépendances (Le dossier le plus lourd, généré par npm install)
+node_modules/
+
+# Environnement (Fichiers contenant vos mots de passe/clés API)
+.env
+.env.local
+
+# Logs (Fichiers de debug générés par npm ou nodemon)
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build (Dossier généré si vous utilisez React/Vite/Next.js)
+dist/
+build/
+
+# Système (Fichiers inutiles générés par Windows ou Mac)
+.DS_Store
+Thumbs.db
